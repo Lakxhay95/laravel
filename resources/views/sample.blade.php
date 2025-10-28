@@ -1,0 +1,1 @@
+This is created for a sample page blade.php
